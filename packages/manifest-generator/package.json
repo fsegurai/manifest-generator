@@ -1,6 +1,6 @@
 {
   "name": "@fsegurai/manifest-generator",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "A simple manifest and search-index generator based on project documentation.",
   "type": "module",
   "main": "./dist/index.cjs",
@@ -77,7 +77,7 @@
   },
   "peerDependencies": {},
   "dependencies": {
-    "js-yaml": "^5.4.2"
+    "js-yaml": "^5.5.0"
   },
   "devDependencies": {}
 }

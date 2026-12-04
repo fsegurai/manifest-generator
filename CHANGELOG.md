@@ -11,6 +11,26 @@ New features, bug fixes, and improvements will be documented here before the nex
 
 ---
 
+## [1.2.1] - 2026-12-03
+
+### 🔐 Security
+
+- **Update dependencies** — address potential vulnerabilities and/or improvements in runtime and development
+  dependencies.
+	- Dependencies
+		- `js-yaml` from `5.4.2` to `5.5.0`
+	- Dev Dependencies
+		- `@biomejs/biome` from `2.6.8` to `2.6.10`
+		- `@types/node` from `26.6.6` to `26.6.11`
+		- `marked` from `18.2.1` to `18.4.0` (demo only)
+		- `portless` from `0.18.1` to `0.19.0`
+		- `terser` from `5.51.2` to `5.51.4`
+		- `vite` from `8.3.8` to `8.4.1`
+
+**Full Changelog**: https://github.com/fsegurai/manifest-generator/compare/v1.2.0...v1.2.1
+
+---
+
 ## [1.2.0] - 2026-11-19
 
 ### ✨ Features
@@ -468,7 +488,9 @@ New features, bug fixes, and improvements will be documented here before the nex
 
 ---
 
-[unreleased]: https://github.com/fsegurai/manifest-generator/compare/v1.2.0...HEAD
+[unreleased]: https://github.com/fsegurai/manifest-generator/compare/v1.2.1...HEAD
+
+[1.2.1]: https://github.com/fsegurai/manifest-generator/compare/v1.2.0...v1.2.1
 
 [1.2.0]: https://github.com/fsegurai/manifest-generator/compare/v1.1.0...v1.2.0
 
