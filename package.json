@@ -1,6 +1,6 @@
 {
   "name": "@fsegurai/manifest-generator-monorepo",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "A simple manifest and search-index generator based on project documentation.",
   "type": "module",
   "license": "MIT",
@@ -68,22 +68,22 @@
   "dependencies": {
     "@material/web": "^2.5.0",
     "clipboard": "^2.0.11",
-    "marked": "^18.2.1",
+    "marked": "^18.4.0",
     "marked-highlight": "^2.2.4",
     "prismjs": "^1.30.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
-    "@types/node": "^26.6.6",
+    "@biomejs/biome": "^2.6.10",
+    "@types/node": "^26.6.11",
     "@types/prismjs": "^1.26.6",
     "@typescript/typescript6": "^6.0.2",
     "bun-types": "^1.4.5",
     "husky": "^9.1.7",
-    "portless": "^0.18.1",
+    "portless": "^0.19.0",
     "rimraf": "^6.1.4",
-    "terser": "^5.51.2",
+    "terser": "^5.51.4",
     "typescript": "^7.0.2",
-    "vite": "^8.3.8",
+    "vite": "^8.4.1",
     "vite-plugin-dts": "^5.1.2"
   }
 }
